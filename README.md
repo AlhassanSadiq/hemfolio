@@ -4,6 +4,21 @@ A measurement book for tailoring studios. The studio owner records a fitting onc
 
 ![Hemfolio client directory with fictional records](docs/studio.png)
 
+## Try both roles locally
+
+With Node.js 24 installed, run these commands in a fresh clone.
+
+```sh
+npm ci
+npm run demo
+```
+
+Open the local URL printed in your terminal. Sign in as **admin@example.test** with the temporary password shown there. Open a private browser window and sign in as **tailor@example.test** with the same password.
+
+The admin sees three fictional clients. The tailor sees only Ari Lane. Assign another client to Jamie Lee as the admin, then refresh the tailor’s window to see the change.
+
+The demo uses a fresh temporary SQLite database each time. Stop it with Ctrl+C before starting the regular app. Use fictional data only.
+
 ## From fitting to handoff
 
 1. An administrator adds a client, chooses inches or centimetres, and records up to 14 measurements and fitting notes.
@@ -24,7 +39,7 @@ ADMIN_EMAIL='owner@example.com' ADMIN_NAME='Studio Owner' ADMIN_PASSWORD='replac
 npm run dev
 ```
 
-Replace the example credentials before running the command. Open [localhost:3000](http://localhost:3000), sign in and select **Your tailors** to create a team account. The setup command refuses to create a second administrator. The screenshots use fictional records. A new installation starts empty.
+Replace the example credentials before running the command. Open [localhost:3000](http://localhost:3000), sign in and select **Your tailors** to create a team account. The setup command refuses to create a second administrator. The screenshots use fictional records. A regular installation starts empty.
 
 ## How it works
 
